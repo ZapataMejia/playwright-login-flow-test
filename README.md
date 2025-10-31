@@ -114,7 +114,3 @@ npm run install:browsers
 # Timeout issues - aumentar en playwright.config.ts
 actionTimeout: 30000
 ```
-
----
-
-**Día 1/365** - Reto de automatización de pruebas diarias 🚀
